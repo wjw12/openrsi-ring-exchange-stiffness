@@ -1,0 +1,11 @@
+rho_s / J, c / (J a), m
+NN linear          0.2500 1.4142 0.3034   ratio to NN 1.0000 1.0000 1.0000   times Monte Carlo NN 0.1808 1.6585 0.3074
+NN self-consistent  0.1757 1.6376 0.3034   ratio to NN 1.0000 1.0000 1.0000   times Monte Carlo NN 0.1808 1.6585 0.3074
+A linear          0.2335 1.2894 0.3110   ratio to NN 0.9340 0.9117 1.0251   times Monte Carlo NN 0.1689 1.5121 0.3151
+A self-consistent  0.1728 1.4210 0.3222   ratio to NN 0.9836 0.8677 1.0618   times Monte Carlo NN 0.1778 1.4391 0.3264
+B linear          0.2185 1.1751 0.3190   ratio to NN 0.8740 0.8309 1.0513   times Monte Carlo NN 0.1580 1.3781 0.3232
+B self-consistent  0.1701 1.2218 0.3420   ratio to NN 0.9682 0.7461 1.1271   times Monte Carlo NN 0.1751 1.2374 0.3465
+C linear          0.1600 1.0088 0.2740   ratio to NN 0.6400 0.7133 0.9031   times Monte Carlo NN 0.1157 1.1830 0.2776
+C self-consistent  0.1234 1.0899 0.3126   ratio to NN 0.7024 0.6656 1.0305   times Monte Carlo NN 0.1270 1.1038 0.3168
+Katanin and Kampf, couplings of their Eq. 18: rho_s = 23.93 meV (paper 23.8), c = 205.9 meV a (paper 206)
+set A with J = 148 meV, a = 3.81 A: c = 853 (linear), 811 (self-consistent) meV A

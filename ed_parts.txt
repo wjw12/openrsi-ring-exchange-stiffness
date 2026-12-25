@@ -1,0 +1,7 @@
+E/N in units of J, gap = N (E(S_z = 1) - E(S_z = 0)), M2 = 3 <(sum of staggered S_z)^2> / N^2
+ring only  N = 16  E/N = -0.6036638  N*gap = 4.31807  M2 = 0.293776
+J' and J'' only  N = 16  E/N = -0.6435372  N*gap = 9.56874  M2 = 0.264245
+ring only  N = 18  E/N = -0.6024037  N*gap = 4.78580  M2 = 0.279084
+J' and J'' only  N = 18  E/N = -0.6361033  N*gap = 9.29144  M2 = 0.257668
+ring only  N = 20  E/N = -0.5981121  N*gap = 4.38844  M2 = 0.274002
+J' and J'' only  N = 20  E/N = -0.6336007  N*gap = 9.51425  M2 = 0.245617
