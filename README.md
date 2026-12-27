@@ -36,3 +36,7 @@ Both are divided by their own nearest-neighbour value and multiplied by the Mont
 ## Test for a new program
 
 `ed.txt` lists E/N, N[E(S^z = 1) − E(S^z = 0)] and the squared staggered moment for all sets and clusters. The nearest-neighbour energies −0.701780 (16) and −0.690808 (20) are those of Schulz, Ziman and Poilblanc, arXiv:cond-mat/9402061.
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
